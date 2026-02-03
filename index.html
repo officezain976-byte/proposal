@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proposal Card</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-cover bg-center"
+style="background-image: url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-pink-500/40"></div>
+
+  <!-- Card -->
+  <div class="relative bg-transparent backdrop-blur-xl rounded-3xl shadow-2xl 
+              p-6 sm:p-8 w-[90%] max-w-sm text-center">
+
+    <h1 class="text-xl sm:text-2xl font-bold text-pink-100 mb-3">
+      💖 MEHAK, will you be mine?
+    </h1>
+
+    <p class="text-gray-100 text-sm sm:text-base mb-6">
+      I have a special question for you.  
+      Will you marry me and make me the happiest person alive? 💍
+    </p>
+
+    <!-- Buttons container -->
+    <div class="flex justify-center gap-4 mt-4">
+      
+      <!-- Accept Button -->
+      <button
+        onclick="acceptProposal()"
+        class="px-5 sm:px-6 py-2 rounded-full 
+               bg-gradient-to-r from-green-400 to-green-600 
+               text-white font-semibold shadow-lg 
+               hover:scale-105 active:scale-95 transition-all duration-300"
+      >
+        Accept 💖
+      </button>
+
+      <!-- Reject Button -->
+      <button
+        id="rejectBtn"
+        onmouseover="moveButton()"
+        class="px-5 sm:px-6 py-2 rounded-full 
+               bg-gradient-to-r from-red-400 to-red-600 
+               text-white font-semibold shadow-lg 
+               transition-all duration-300 relative"
+      >
+        Reject ❌
+      </button>
+
+    </div>
+  </div>
+
+  <script>
+    function acceptProposal() {
+      alert("Yayyy! 💖 You said YES! 🎉💍");
+    }
+
+    function moveButton() {
+      const btn = document.getElementById("rejectBtn");
+
+      const x = Math.random() * 120 - 60;
+      const y = Math.random() * 150 - 240;
+
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+  <script>
+  function acceptProposal() {
+    window.location.href = "congratulations.html";
+  }
+
+  function moveButton() {
+    const btn = document.getElementById("rejectBtn");
+
+    const x = Math.random() * 120 - 60;
+    const y = Math.random() * 150 - 240;
+
+    btn.style.transform = `translate(${x}px, ${y}px)`;
+  }
+</script>
+
+
+</body>
+</html>
